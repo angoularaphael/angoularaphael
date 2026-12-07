@@ -5,7 +5,7 @@
 </a>
 
 ![EPSI](https://img.shields.io/badge/EPSI-Bachelor%203%20fullstack-f59e0b?style=flat-square&labelColor=0f172a)
-![Alternance](https://img.shields.io/badge/Statut-Alternant-fbbf24?style=flat-square&labelColor=0f172a)
+![Alternance](https://img.shields.io/badge/Alternance-Boxing%20Center-fbbf24?style=flat-square&labelColor=0f172a)
 ![Ville](https://img.shields.io/badge/Ville-Toulouse-94a3b8?style=flat-square&labelColor=0f172a)
 ![Visites](https://komarev.com/ghpvc/?username=angoularaphael&style=flat-square&color=f59e0b&label=visites)
 
@@ -16,12 +16,13 @@
 J'ai appris à coder en faisant des bots WhatsApp à Douala, avec mon associé, sous le nom Kerm Host.
 Depuis, je suis passé par deux stages, un Bachelor validé chez Keyce, et me voilà en Bachelor 3 développeur fullstack à l'EPSI, en alternance.
 
-À côté des cours, je développe les outils d'un réseau de salles de boxe à Toulouse : l'appli mobile, les sites des clubs, la compta, et des bots qui répondent aux adhérents par WhatsApp, mail, SMS et téléphone.
+Mon alternance, je la fais chez Boxing Center, un réseau de salles de boxe à Toulouse. J'y développe les outils du club : l'appli mobile, les sites des clubs, la compta, et des bots qui répondent aux adhérents par WhatsApp, mail, SMS et téléphone.
 
 ```js
 const raphael = {
   ecole: "EPSI",
-  formation: "Bachelor 3 développeur fullstack, en alternance",
+  formation: "Bachelor 3 développeur fullstack",
+  alternance: "Boxing Center, Toulouse",
   ville: "Toulouse",
   terrain: ["bots", "apps mobiles", "sites", "outils métier"],
   regle: "si une tâche revient chaque semaine, elle doit se faire toute seule",
@@ -51,8 +52,9 @@ Et aussi : un outil pour les managers de salle, une boutique de matériel de box
 
 ```text
 2026 - aujourd'hui   Bachelor 3 développeur fullstack, EPSI ............ en alternance
+2026 - aujourd'hui   Alternant développeur fullstack, Boxing Center, Toulouse
 2025 - 2026          Bachelor 2 développement web, Keyce Academy ....... validé
-2025 - aujourd'hui   Dev web et automatisation, Boxing Center, Toulouse
+2025 - 2026          Dev web et automatisation, Boxing Center, Toulouse
 2025                 Assistant développeur stagiaire, Mairie de Douala 4e
 2025 - aujourd'hui   Bénévole, Linkee Toulouse
 2024 - 2025          Bachelor 1 informatique, Keyce Douala ............. major de promo
